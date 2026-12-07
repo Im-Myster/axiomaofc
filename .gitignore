@@ -1,0 +1,12 @@
+# Dados privados e artefatos locais
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+build/
+coverage/
+saves/
+private/
+secrets/
+*.log
