@@ -14,7 +14,7 @@
 | AX2D-008 | Direção recuperada | Casa alugada inicialmente vazia; fundação da empresa via gameplay; sem instalações avançadas no início. Planta exata a aprovar. |
 | AX2D-009 | Pendente | Capital inicial: documento mestre antigo cita 2.000 unidades coletivas e kit; Preview Godot registrou R$4.000 por jogador e aluguel R$1.200/mês. Não herdar valores ou equipamentos sem decisão. |
 | AX2D-010 | Pendente | Aurora na Preview Godot: 320×220m, 6 ruas, 21 edifícios, 37 zonas, 44 portas, 31 postos, 10 lotes. Números históricos, não aprovados para escala 2D nova. |
-| AX2D-011 | Pendente | Stack, tamanho lógico de tiles, escala de sprites, hardware de referência, metas de rede e plano de hospedagem serão avaliados por CORE/NETWORK e auditados. |
+| AX2D-011 | Recomendação aceita pela CEO; ratificação do proprietário pendente | TypeScript strict no cliente e servidor; Canvas 2D inicial sob interface substituível e migração a WebGL condicionada a medições; Node.js autoritativo, WebSocket e SQLite com exportação JSON versionada. Tick de 20 Hz é hipótese. Nenhum benchmark, implementação, contratação ou abertura das próximas fases foi autorizado. Grid, escala de sprites e hardware para medição seguem pendentes. |
 | AX2D-012 | Vigente | Narrativa secreta fora do Git público e cliente; nenhum spoiler em relatórios ao proprietário. |
 | AX2D-013 | Meta | 60 FPS medidos em hardware/navegador/resolução/cenário registrados; não afirmar antes de teste. |
 
