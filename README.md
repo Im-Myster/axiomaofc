@@ -18,16 +18,13 @@ Cada documento separa três níveis:
 1. [Grafo, inventário e dependências](docs/00_GRAFO_E_INVENTARIO.md)
 2. [Mundo físico, objetos e interação universal](docs/01_MUNDO_FISICO_E_INTERACAO.md)
 3. [Tecnologia, computadores e fabricação](docs/02_TECNOLOGIA_E_FABRICACAO.md)
-4. [Aprendizagem e referências do mundo real](docs/03_APRENDIZADO_E_REFERENCIAS.md)
+4. [Aprendizagem e referências do mundo real](docs/03_APRENDIZAGEM_E_REFERENCIAS.md)
 5. [Espiritualidade, mediunidade e plantas místicas](docs/04_ESPIRITUALIDADE_E_MEDIUNIDADE.md)
 6. [NPCs, contratação e negócios próprios](docs/05_NPCS_E_NEGOCIOS.md)
 7. [Finanças, patrimônio e justiça](docs/06_FINANCAS_PATRIMONIO_E_JUSTICA.md)
 8. [Conquistas e publicação na Steam](docs/07_CONQUISTAS_E_STEAM.md)
 9. [Sequência de desenvolvimento e validação](docs/08_ROADMAP_E_VALIDACAO.md)
 10. [Rastreabilidade, exclusões e pendências](docs/09_RASTREABILIDADE_E_PENDENCIAS.md)
-11. [Personagens, abertura e tempo](docs/10_PERSONAGENS_ABERTURA_E_TEMPO.md)
-12. [Mobilidade, mundo aberto e cultura](docs/11_MOBILIDADE_MUNDO_E_CULTURA.md)
-13. [Narrativa e progressão](docs/12_NARRATIVA_E_PROGRESSAO.md)
 
 ## Princípios obrigatórios
 

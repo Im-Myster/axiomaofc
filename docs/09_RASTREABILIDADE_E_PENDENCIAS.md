@@ -16,6 +16,18 @@ Não usar como fonte:
 | Tema | Confirmação |
 |---|---|
 | Habilidades mediúnicas | Não podem ser esquecidas; o sistema espiritual deve receber profundidade |
+| Mundo 2D | Blocos 1×1 adjacentes com propriedades individuais; cada bloco mede 10 × 10 cm |
+| Espaço | Altura lógica Z para apoio, empilhamento e colisão sem transformar o jogo em 3D |
+| Câmera | 2D inclinada, referência visual em Pokémon |
+| Reformas | Modo de edição planeja; o personagem quebra paredes e instala portas/janelas fisicamente, com ferramentas, materiais e etapas persistentes |
+| Mundo aberto | Mundo contínuo e grande, com regiões/chunks e simulação persistente |
+| Tempo | Um dia equivale a seis horas reais; modos Mundo Vivo, Presença e Especial |
+| Sono | Quando os quatro dormem juntos, o tempo acelera; ao primeiro acordar, volta ao normal |
+| História | Quatro amigos desempregados; Myster e Shiyori idealizam a empresa e convidam PH e Buggando |
+| Capital | ¤20.000 iniciais: ¤10.000 de Myster e ¤10.000 de Shiyori; economias pessoais individuais não definidas |
+| Narrativa | História principal, secundárias e emergentes; missões naturais, causalidade, consequências, memória narrativa, histórias individuais, terror/comédia e segredos protegidos |
+| Mobilidade | Veículos físicos, transporte público, viagens, carga, porta-malas, manutenção, restauração, oficinas e transportadora |
+| Cultura | Música, cinema, esportes, e-sports, gastronomia, turismo, hobbies, relações sociais, mídia, eventos e empresas culturais |
 | Plantas místicas | Ervas e plantas usadas em trabalhos devem existir no jogo |
 | Aprendizagem | O jogador deve poder aprender no jogo o que pode aprender na realidade |
 | Referências reais | Incluir referências a especialistas e personalidades contemporâneas, preferencialmente brasileiras |
@@ -44,7 +56,7 @@ A numeração e o conteúdo integral das demais mecânicas não foram recuperado
 Também permanecem pendentes:
 - catálogo e nomes finais das marcas fictícias;
 - lista de componentes e gerações de hardware;
-- catálogo de plantas e ervas místicas;
+- catálogo completo de plantas e ervas místicas; a lista inicial citada inclui alecrim, arruda, guiné, manjericão, alfazema e espada-de-São-Jorge;
 - lista exata de habilidades mediúnicas;
 - regras completas das práticas espirituais;
 - detalhes de comportamento das entidades;
@@ -52,11 +64,12 @@ Também permanecem pendentes:
 - regras de contratação, remuneração e desempenho dos NPCs;
 - instituições financeiras e instrumentos de investimento;
 - regras e procedimentos jurídicos do universo;
-- lista final de conquistas e seus critérios;
+- lista final de nomes e critérios das conquistas; o escopo prevê 300 conquistas internas e 100 oficiais na Steam inicialmente;
 - nomes e áreas de outras personalidades contemporâneas que aparecerão no jogo.
 - lista completa de veículos, fabricantes fictícios, oficinas e serviços de transporte.
 - especificação integral do sistema cultural e das atividades de cada setor.
 - regras de calendário além da duração do dia e dos modos já registrados.
+- confirmação formal de qualquer proposta atribuída à Mecânica 40; não a incluir como aprovada enquanto não houver registro explícito.
 
 ## 5. Como completar uma pendência
 

@@ -1,13 +1,28 @@
-# 01 — Mundo físico, objetos e interação universal
+# 01 — Mundo 2D, mundo físico e interação universal
 
-## 1. Requisitos confirmados
+## 1. Estrutura do mundo
 
-### Mecânica 02
+O mundo é construído literalmente por blocos **1×1 adjacentes**. Cada bloco possui propriedades individuais. A escala aprovada define cada bloco como **10 × 10 cm**.
 
-- Mundo 2D com câmera inclinada, tendo Pokémon como referência de leitura visual.
-- Malha física de construção de **10 × 10 cm**.
-- Objetos e móveis podem girar livremente em **360 graus**.
-- Mudança e movimentação de objetos devem ser atividades físicas, com cooperação quando aplicável.
+Paredes, pisos, portas, janelas, móveis e outras estruturas são composições desses blocos. Não são apenas imagens decorativas: os blocos possuem estado e propriedades próprios.
+
+O mundo permanece 2D, mas objetos podem ter altura lógica **Z**. Essa altura é usada para representar elevação, apoio, empilhamento e colisão sem transformar o jogo em 3D.
+
+O mundo é aberto, contínuo e grande. Regiões/chunks podem ser usados internamente para processamento e persistência, mas não devem quebrar a continuidade percebida do mundo.
+
+## 2. Câmera e espaço
+
+- A câmera é 2D inclinada, com referência de leitura visual em Pokémon.
+- Não usar uma câmera vertical reta que elimine a inclinação aprovada.
+- A rotação de móveis e objetos deve permitir **360 graus**.
+- A malha de 10 cm define a escala física de posicionamento.
+- A altura lógica Z permite objetos sobre superfícies, empilhamento e diferenças de elevação.
+
+## 3. Mecânica 02 — mudança, objetos e computadores
+
+Requisitos aprovados:
+
+- Mudança e movimentação de objetos são atividades físicas, com cooperação quando aplicável.
 - Computadores são modulares: componentes podem ser instalados, removidos e atualizados, respeitando compatibilidade.
 - O patamar tecnológico inicial é limitado; o topo de desempenho do período equivale aproximadamente a uma **GTX 1050 Ti**.
 - Internet é contratável.
@@ -15,7 +30,7 @@
 - A manipulação de equipamentos possui riscos físicos e possibilidade de dano.
 - Marcas comerciais do mundo são fictícias, inspiradas em marcas reais.
 
-### Mecânica 28 — interação física universal
+## 4. Mecânica 28 — interação física universal
 
 - Manipulação livre de objetos.
 - Altura, apoio e empilhamento importam.
@@ -25,7 +40,7 @@
 - A física deve ser consistente entre os sistemas.
 - Componentes desmontáveis mantêm seu estado e suas partes.
 
-## 2. Modelo de objeto
+## 5. Modelo de objeto
 
 Todo objeto interativo deve possuir, conforme sua natureza:
 
@@ -33,6 +48,7 @@ Todo objeto interativo deve possuir, conforme sua natureza:
 |---|---|
 | Posição e orientação | Localização no mundo e rotação |
 | Dimensões e volume | Ocupação de espaço e transporte |
+| Altura Z | Apoio, elevação, empilhamento e colisão |
 | Peso | Levantamento, carregamento e estabilidade |
 | Estado | Aberto, fechado, ligado, desligado, montado, desmontado etc. |
 | Integridade | Desgaste, quebra e dano |
@@ -42,7 +58,7 @@ Todo objeto interativo deve possuir, conforme sua natureza:
 
 A lista de propriedades deve ser aplicada conforme o tipo de objeto; não é necessário simular uma propriedade irrelevante para todos os itens.
 
-## 3. Fluxo universal de interação
+## 6. Fluxo universal de interação
 
 ~~~mermaid
 flowchart TD
@@ -57,9 +73,9 @@ flowchart TD
     F -- "Sim" --> I["Atualiza objeto e mundo"]
 ~~~
 
-## 4. Exemplos de interação
+## 7. Exemplos de interação
 
-Os exemplos abaixo ilustram a abrangência do sistema:
+Os exemplos ilustram a abrangência do sistema:
 
 - Garrafa: abrir, fechar e beber.
 - Caixa: abrir, guardar itens e transportar.
@@ -72,16 +88,35 @@ Os exemplos abaixo ilustram a abrangência do sistema:
 
 Não são minijogos independentes. São ações do mesmo sistema físico, com controles adequados ao objeto.
 
-## 5. Mockup de interação
+## 8. Edição e execução física de reformas
+
+O modo de edição serve para planejar a alteração do ambiente. Ele não conclui a obra. Para transformar o plano em construção real, o personagem precisa ir ao local e executar cada etapa fisicamente.
+
+Exemplos aprovados: quebrar paredes e instalar portas ou janelas. Essas ações exigem ferramentas e materiais adequados e deixam etapas persistentes no mundo. A obra pode ser interrompida e retomada.
+
+~~~mermaid
+flowchart TD
+    A["Planejar alteração no modo de edição"] --> B["Obter materiais e ferramentas"]
+    B --> C["Personagem vai até o local"]
+    C --> D["Executa a etapa fisicamente"]
+    D --> E["Atualiza blocos, objetos e resíduos"]
+    E --> F{"Obra concluída?"}
+    F -- "Não" --> G["Guardar estado e retomar depois"]
+    G --> D
+    F -- "Sim" --> H["Ambiente atualizado e persistente"]
+~~~
+
+## 9. Mockup de interação
 
 ~~~text
 ┌────────────────────── INTERAÇÃO ───────────────────────────┐
 │ Objeto: Gabinete de computador                              │
 │ Estado: montado • desligado                                 │
 │ Posição: bancada / espaço 04                                │
+│ Altura lógica: Z                                             │
 │                                                            │
 │ Ações possíveis:                                            │
-│ [Mover] [Girar] [Abrir] [Examinar] [Transportar]             │
+│ [Mover] [Girar 360°] [Abrir] [Examinar] [Transportar]        │
 │                                                            │
 │ Requisitos da ação:                                          │
 │ Ferramenta: depende da ação                                 │
@@ -90,17 +125,18 @@ Não são minijogos independentes. São ações do mesmo sistema físico, com co
 └────────────────────────────────────────────────────────────┘
 ~~~
 
-## 6. Cooperação física
+## 10. Critérios de aceite
 
-Quando uma tarefa exige mais força, alcance ou coordenação, o sistema permite participação simultânea. A cooperação deve alterar a execução real: posição dos participantes, objeto, sincronização e estado da tarefa. Não conceder conclusão automática apenas porque dois jogadores selecionaram a mesma opção.
-
-## 7. Critérios de aceite
-
-- Uma grade de 10 cm pode posicionar objetos com precisão.
+- O mundo é composto por blocos 1×1 adjacentes, cada um com propriedades individuais.
+- Cada bloco mede 10 × 10 cm.
+- A câmera é 2D inclinada e mantém a leitura visual aprovada.
+- A altura lógica Z permite apoio, empilhamento e colisão.
+- O mundo é aberto, contínuo e persistente.
 - A rotação de móveis cobre 360 graus.
 - Cabos não funcionam quando o comprimento físico é insuficiente.
 - Objetos podem ser carregados, apoiados, empilhados e transportados.
 - Ferramentas incompatíveis não executam a ação.
 - Uma ação interrompida preserva o estágio alcançado.
 - Dois jogadores conseguem cooperar na mesma tarefa.
+- O modo de edição apenas planeja; reformas exigem execução física com ferramentas, materiais e etapas persistentes.
 - O mesmo objeto mantém identidade e estado ao ser movido entre sistemas.

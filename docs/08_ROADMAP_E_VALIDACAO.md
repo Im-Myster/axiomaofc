@@ -8,27 +8,22 @@ A sequência deve respeitar dependências técnicas e produzir etapas jogáveis.
 
 | Etapa | Entrega | Dependência principal |
 |---:|---|---|
-| 1 | Mundo 2D em blocos 1×1, mundo aberto contínuo e estados persistentes | Fundação do mundo |
-| 2 | Personagens, premissa inicial, casa alugada e mudança jogável | Mundo físico |
-| 3 | Tempo de jogo, modos de continuidade e sono conjunto | Mundo e multiplayer |
-| 4 | Interação física, malha de 10 cm, altura Z e reformas por execução física | Objetos e mundo |
-| 5 | Computadores modulares, cabeamento e internet contratável | Interação física |
-| 6 | Fabricação livre de objetos e máquinas | Interação, materiais e conhecimento |
-| 7 | Marcas fictícias e mercado de tecnologia no patamar inicial | Catálogo de produtos e economia |
-| 8 | Sistema de aprendizagem e referências de todas as áreas | Conteúdo de conhecimento |
-| 9 | NPCs contratáveis e operação de negócios próprios | NPCs, propriedades e economia |
-| 10 | Bancos, investimentos, bolsa e patrimônio | Contabilidade dos negócios e personagens |
-| 11 | Polícia, investigação criminal e justiça | NPCs, ocorrências e registros |
-| 12 | Veículos físicos, mobilidade, viagens e logística | Interação, mundo e economia |
-| 13 | Cultura, entretenimento, mídia e empresas culturais | Mundo, NPCs e economia |
-| 14 | Fundamentos de espiritualidade e habilidades mediúnicas | Aprendizagem e interação |
-| 15 | Exploração astral e evolução mediúnica | Fundamentos espirituais |
-| 16 | Entidades autônomas | Estado do mundo e sistema espiritual |
-| 17 | Trabalhos, rituais, oferendas e plantas místicas | Materiais e práticas espirituais |
-| 18 | Cartomancia, tarô, búzios e inteligência oracular | Aprendizagem e instrumentos |
-| 19 | Incorporação, manifestações e desobsessão | Habilidades, entidades e trabalhos |
-| 20 | Motor narrativo e campanha contínua | Estado persistente e sistemas do mundo |
-| 21 | Conquistas e integração Steam | Eventos confiáveis de todas as mecânicas |
+| 1 | Mundo físico, câmera, malha de 10 cm e objetos | Fundação do mundo |
+| 2 | Interação física universal e cooperação | Objetos e estados persistentes |
+| 3 | Computadores modulares, cabeamento e internet contratável | Interação física |
+| 4 | Fabricação livre de objetos e máquinas | Interação, materiais e conhecimento |
+| 5 | Marcas fictícias e mercado de tecnologia no patamar inicial | Catálogo de produtos e economia |
+| 6 | Sistema de aprendizagem e referências de todas as áreas | Conteúdo de conhecimento |
+| 7 | NPCs contratáveis e operação de negócios próprios | NPCs, propriedades e economia |
+| 8 | Bancos, investimentos, bolsa e patrimônio | Contabilidade dos negócios e personagens |
+| 9 | Polícia, investigação criminal e justiça | NPCs, ocorrências e registros |
+| 10 | Fundamentos de espiritualidade e habilidades mediúnicas | Aprendizagem e interação |
+| 11 | Exploração astral e evolução mediúnica | Fundamentos espirituais |
+| 12 | Entidades autônomas | Estado do mundo e sistema espiritual |
+| 13 | Trabalhos, rituais, oferendas e plantas místicas | Materiais e práticas espirituais |
+| 14 | Cartomancia, tarô, búzios e inteligência oracular | Aprendizagem e instrumentos |
+| 15 | Incorporação, manifestações e desobsessão | Habilidades, entidades e trabalhos |
+| 16 | Sistema de conquistas e integração Steam | Eventos confiáveis de todas as mecânicas |
 
 A ordem é uma proposta de produção baseada nas dependências. O proprietário pode alterar prioridades sem perder a rastreabilidade dos requisitos.
 

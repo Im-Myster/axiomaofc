@@ -38,7 +38,7 @@ O detalhamento de implementação deve permitir:
 
 ## 4. Plantas e ervas místicas
 
-As plantas e ervas místicas são recursos próprios do sistema espiritual e devem ter utilidade concreta nos trabalhos. O brainstorm aprovou que elas possam ser cultivadas, descobertas, trocadas, secas, armazenadas e processadas, além de integradas a exploração, comércio e pesquisa.
+As plantas e ervas místicas são recursos próprios do sistema espiritual e devem ter utilidade concreta nos trabalhos.
 
 O sistema precisa permitir que o jogador:
 
@@ -48,7 +48,7 @@ O sistema precisa permitir que o jogador:
 4. selecione o material durante a preparação de um trabalho;
 5. observe como a escolha influencia o processo e o resultado ficcional.
 
-A variedade de espécies, nomenclaturas, propriedades, formas de preparo e combinações deve ser documentada em um catálogo próprio. Espécies citadas na proposta aprovada: **alecrim, arruda, guiné, manjericão, alfazema e espada-de-São-Jorge**. Não atribuir efeitos médicos reais às plantas nem apresentar propriedades espirituais ficcionais como fatos científicos. As propriedades energéticas pertencem às regras ficcionais do jogo.
+A variedade de espécies, nomenclaturas, propriedades, formas de preparo e combinações deve ser documentada em um catálogo próprio. Não atribuir efeitos médicos reais às plantas nem apresentar propriedades espirituais ficcionais como fatos científicos.
 
 ## 5. Trabalhos espirituais e rituais
 
@@ -64,7 +64,7 @@ flowchart TD
     F --> G["Registrar aprendizado e consequência"]
 ~~~
 
-Este fluxo organiza a execução. A proposta aprovada estabelece que trabalhos combinam intenção, propriedades ficcionais, preparo, contexto, afinidade espiritual e guias; o preparo não é uma receita fixa. Os resultados dependem da combinação e do contexto simulados.
+Este fluxo organiza a execução; não define uma receita universal nem resultados fixos. As regras específicas de combinação continuam pendentes de detalhamento rastreável.
 
 ## 6. Oráculos
 
@@ -105,9 +105,6 @@ Esses sistemas devem ser integrados, mas não fundidos em uma única ação gen�
 - Habilidades mediúnicas possuem aprendizagem e uso jogável.
 - A espiritualidade não é apenas uma árvore de atributos.
 - Plantas e ervas místicas são recursos utilizáveis em trabalhos.
-- As seis espécies citadas aparecem no catálogo inicial.
-- Cultivo, descoberta, troca, secagem, armazenamento e processamento são atividades integradas.
-- Trabalhos não são resolvidos por uma receita fixa.
 - Trabalhos exigem preparação e execução.
 - Oráculos exigem participação e interpretação.
 - Exploração astral, entidades, incorporação e desobsessão mantêm suas funções distintas.
