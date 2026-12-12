@@ -30,8 +30,8 @@ A numeração acima é mantida somente nos itens cuja referência foi recuperada
 
 ~~~mermaid
 flowchart TD
-    WORLD["Mundo físico e estado compartilhado"]
-    OBJECTS["Objetos, propriedades e inventário"]
+    WORLD["Mundo 2D aberto, contínuo e persistente"]
+    OBJECTS["Blocos 1×1 de 10 cm, objetos e propriedades individuais"]
     INTERACTION["Interação física universal — 28"]
     FABRICATION["Fabricação livre — 29"]
     COMPUTING["Computadores e tecnologia inicial"]

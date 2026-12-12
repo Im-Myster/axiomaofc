@@ -18,7 +18,7 @@ Cada documento separa três níveis:
 1. [Grafo, inventário e dependências](docs/00_GRAFO_E_INVENTARIO.md)
 2. [Mundo físico, objetos e interação universal](docs/01_MUNDO_FISICO_E_INTERACAO.md)
 3. [Tecnologia, computadores e fabricação](docs/02_TECNOLOGIA_E_FABRICACAO.md)
-4. [Aprendizagem e referências do mundo real](docs/03_APRENDIZAGEM_E_REFERENCIAS.md)
+4. [Aprendizagem e referências do mundo real](docs/03_APRENDIZADO_E_REFERENCIAS.md)
 5. [Espiritualidade, mediunidade e plantas místicas](docs/04_ESPIRITUALIDADE_E_MEDIUNIDADE.md)
 6. [NPCs, contratação e negócios próprios](docs/05_NPCS_E_NEGOCIOS.md)
 7. [Finanças, patrimônio e justiça](docs/06_FINANCAS_PATRIMONIO_E_JUSTICA.md)

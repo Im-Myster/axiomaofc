@@ -1,6 +1,14 @@
 # 01 — Mundo físico, objetos e interação universal
 
-## 1. Requisitos confirmados
+## 1. Estrutura do mundo 2D
+
+O mundo é construído literalmente por blocos 1×1 adjacentes. Cada bloco possui propriedades individuais. A malha aprovada define cada bloco como uma unidade física de **10 × 10 cm**.
+
+Paredes, pisos, portas, janelas, móveis e demais estruturas são composições desses blocos, não imagens sem estado próprio. O mundo permanece 2D, mas objetos podem possuir altura lógica Z para representar apoio, elevação, empilhamento e colisão.
+
+O mundo é aberto, contínuo e grande, organizado internamente em regiões/chunks com simulação persistente. A divisão em chunks é uma estratégia de processamento: não deve fazer o mundo parecer uma coleção de mapas desconectados.
+
+## 2. Requisitos confirmados
 
 ### Mecânica 02
 
@@ -25,7 +33,7 @@
 - A física deve ser consistente entre os sistemas.
 - Componentes desmontáveis mantêm seu estado e suas partes.
 
-## 2. Modelo de objeto
+## 4. Modelo de objeto
 
 Todo objeto interativo deve possuir, conforme sua natureza:
 
@@ -42,7 +50,7 @@ Todo objeto interativo deve possuir, conforme sua natureza:
 
 A lista de propriedades deve ser aplicada conforme o tipo de objeto; não é necessário simular uma propriedade irrelevante para todos os itens.
 
-## 3. Fluxo universal de interação
+## 5. Fluxo universal de interação
 
 ~~~mermaid
 flowchart TD
@@ -57,7 +65,7 @@ flowchart TD
     F -- "Sim" --> I["Atualiza objeto e mundo"]
 ~~~
 
-## 4. Exemplos de interação
+## 6. Exemplos de interação
 
 Os exemplos abaixo ilustram a abrangência do sistema:
 
@@ -72,7 +80,7 @@ Os exemplos abaixo ilustram a abrangência do sistema:
 
 Não são minijogos independentes. São ações do mesmo sistema físico, com controles adequados ao objeto.
 
-## 5. Mockup de interação
+## 7. Mockup de interação
 
 ~~~text
 ┌────────────────────── INTERAÇÃO ───────────────────────────┐
@@ -90,11 +98,29 @@ Não são minijogos independentes. São ações do mesmo sistema físico, com co
 └────────────────────────────────────────────────────────────┘
 ~~~
 
-## 6. Cooperação física
+## 8. Cooperação física
 
 Quando uma tarefa exige mais força, alcance ou coordenação, o sistema permite participação simultânea. A cooperação deve alterar a execução real: posição dos participantes, objeto, sincronização e estado da tarefa. Não conceder conclusão automática apenas porque dois jogadores selecionaram a mesma opção.
 
-## 7. Critérios de aceite
+## 9. Edição e execução física de reformas
+
+O modo de edição serve para planejar a alteração do ambiente. Ele não conclui a obra. Para transformar o plano em construção real, o personagem precisa ir ao local e executar cada etapa fisicamente.
+
+Exemplos confirmados: quebrar paredes e instalar portas ou janelas. Essas ações exigem ferramentas e materiais adequados e deixam etapas persistentes no mundo. A obra pode ser interrompida e retomada.
+
+~~~mermaid
+flowchart TD
+    A["Planejar alteração no modo de edição"] --> B["Obter materiais e ferramentas"]
+    B --> C["Personagem vai até o local"]
+    C --> D["Executa a etapa fisicamente"]
+    D --> E["Atualiza blocos, objetos e resíduos"]
+    E --> F{"Obra concluída?"}
+    F -- "Não" --> G["Guardar estado e retomar depois"]
+    G --> D
+    F -- "Sim" --> H["Ambiente atualizado e persistente"]
+~~~
+
+## 10. Critérios de aceite
 
 - Uma grade de 10 cm pode posicionar objetos com precisão.
 - A rotação de móveis cobre 360 graus.
