@@ -18,9 +18,15 @@ Este mapa representa apenas os sistemas que podem ser associados com segurança 
 | Mecânica 35 | Incorporação, manifestações mediúnicas e desobsessão | Aprovada |
 | Mecânica 37 | Sistema jurídico, polícia, investigação criminal e justiça | Aprovada |
 | Mecânica 38 | Sistema bancário, investimentos, bolsa e patrimônio | Aprovada |
+| Mecânica 39 | Veículos físicos, transporte, viagens, manutenção e logística | Aprovada |
+| Mecânica 57 | Cultura, entretenimento, mídia, eventos e empresas culturais | Aprovada |
+| Mecânica 27 | Motor narrativo, histórias, missões, causalidade e consequências | Aprovada |
 | Sem numeração recuperada | Aprendizagem de conhecimentos reais e referências contemporâneas, preferencialmente brasileiras, em todas as áreas | Confirmada pelo usuário |
 | Sem numeração recuperada | NPCs contratáveis e propriedade de negócios além da empresa principal | Confirmada pelo usuário |
 | Sem numeração recuperada | Sistema de conquistas com publicação na Steam | Confirmada pelo usuário |
+| Sem numeração recuperada | Quatro personagens, início da história, casa alugada e mudança jogável | Confirmada pelo usuário |
+| Sem numeração recuperada | Mundo aberto contínuo, cidades conectadas e viagens demoradas | Confirmada pelo usuário |
+| Sem numeração recuperada | Tempo de jogo, modos de continuidade e sono conjunto | Confirmada pelo usuário |
 | Sem numeração recuperada | Ervas e plantas místicas usadas em trabalhos espirituais | Confirmada pelo usuário |
 | Sem numeração recuperada | Marcas fictícias inspiradas em empresas de tecnologia reais | Confirmada no brainstorm |
 
@@ -30,8 +36,8 @@ A numeração acima é mantida somente nos itens cuja referência foi recuperada
 
 ~~~mermaid
 flowchart TD
-    WORLD["Mundo físico e estado compartilhado"]
-    OBJECTS["Objetos, propriedades e inventário"]
+    WORLD["Mundo 2D aberto, contínuo e persistente"]
+    OBJECTS["Blocos 1×1 de 10 cm, objetos e propriedades individuais"]
     INTERACTION["Interação física universal — 28"]
     FABRICATION["Fabricação livre — 29"]
     COMPUTING["Computadores e tecnologia inicial"]
@@ -47,8 +53,15 @@ flowchart TD
     ORACLES["Oráculos — 34"]
     INCORP["Incorporação e desobsessão — 35"]
     ACHIEVEMENTS["Conquistas e Steam"]
+    NARRATIVE["Narrativa e progressão — 27"]
+    MOBILITY["Veículos, viagens e logística — 39"]
+    CULTURE["Cultura, entretenimento e mídia — 57"]
+    TIME["Tempo, modos de mundo e sono"]
+    CHARACTERS["Personagens e início da campanha"]
 
     WORLD --> OBJECTS
+    CHARACTERS --> NARRATIVE
+    TIME --> WORLD
     OBJECTS --> INTERACTION
     INTERACTION --> FABRICATION
     FABRICATION --> COMPUTING
@@ -68,6 +81,10 @@ flowchart TD
     COMPUTING --> ACHIEVEMENTS
     MEDIUM --> ACHIEVEMENTS
     BUSINESS --> ACHIEVEMENTS
+    MOBILITY --> ACHIEVEMENTS
+    CULTURE --> ACHIEVEMENTS
+    NARRATIVE --> ACHIEVEMENTS
+    WORLD --> MOBILITY
 ~~~ 
 
 ## 4. Regras de arquitetura
