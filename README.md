@@ -25,6 +25,9 @@ Cada documento separa três níveis:
 8. [Conquistas e publicação na Steam](docs/07_CONQUISTAS_E_STEAM.md)
 9. [Sequência de desenvolvimento e validação](docs/08_ROADMAP_E_VALIDACAO.md)
 10. [Rastreabilidade, exclusões e pendências](docs/09_RASTREABILIDADE_E_PENDENCIAS.md)
+11. [Personagens, abertura e tempo](docs/10_PERSONAGENS_ABERTURA_E_TEMPO.md)
+12. [Mobilidade, mundo aberto e cultura](docs/11_MOBILIDADE_MUNDO_E_CULTURA.md)
+13. [Narrativa e progressão](docs/12_NARRATIVA_E_PROGRESSAO.md)
 
 ## Princípios obrigatórios
 

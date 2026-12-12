@@ -31,7 +31,7 @@ Não usar como fonte:
 
 ## 3. Mecânicas com referência numérica recuperada
 
-Referências rastreáveis: 02, 28, 29, 31, 32, 33, 34, 35, 37 e 38.
+Referências rastreáveis: 02, 27, 28, 29, 31, 32, 33, 34, 35, 37, 38, 39 e 57.
 
 A Mecânica 36 foi identificada em uma resposta anterior como saúde/medicina/hospitais, mas o usuário explicitou que esse assunto já havia sido tratado e não deve ser repetido como novo sistema nesta documentação.
 
@@ -54,6 +54,9 @@ Também permanecem pendentes:
 - regras e procedimentos jurídicos do universo;
 - lista final de conquistas e seus critérios;
 - nomes e áreas de outras personalidades contemporâneas que aparecerão no jogo.
+- lista completa de veículos, fabricantes fictícios, oficinas e serviços de transporte.
+- especificação integral do sistema cultural e das atividades de cada setor.
+- regras de calendário além da duração do dia e dos modos já registrados.
 
 ## 5. Como completar uma pendência
 
