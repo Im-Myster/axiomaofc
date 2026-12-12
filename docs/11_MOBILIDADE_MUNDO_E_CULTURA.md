@@ -14,6 +14,7 @@ Veículos são objetos físicos do mundo. O jogador pode:
 
 - comprar veículos novos e usados;
 - dirigir e utilizar transporte público;
+- obter e manter a documentação do veículo e a habilitação necessária;
 - transportar compras, malas, caixas e equipamentos;
 - guardar objetos no porta-malas;
 - lidar com desgaste e manutenção;
@@ -104,7 +105,7 @@ Esses elementos devem existir como parte da vida do mundo e da economia. O siste
 - Fazendas e regiões possuem escala suficiente para deslocamentos demorados.
 - Hospedagem e camping podem fazer parte de viagens.
 - O jogador pode dormir em locais investigados, inclusive sítios associados a eguns ou kiumbas.
-- Veículos são objetos físicos com carga, desgaste e manutenção.
+- Veículos são objetos físicos com carga, desgaste, manutenção, documentação e habilitação.
 - Compras, malas, caixas e equipamentos podem ser transportados no porta-malas.
 - Veículos usados podem ser restaurados.
 - Oficinas e transportadoras possuem função no mundo.
