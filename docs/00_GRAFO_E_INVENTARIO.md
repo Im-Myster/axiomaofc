@@ -1,103 +1,93 @@
-# 00 — Grafo e inventário rastreável
+# Grafo de mecânicas de Valdéria
 
-## 1. Escopo
+[Índice](../README.md) · [Sequência](08_ROADMAP_E_VALIDACAO.md) · [Rastreabilidade](09_RASTREABILIDADE_E_PENDENCIAS.md)
 
-Este mapa representa apenas os sistemas que podem ser associados com segurança ao brainstorm novo de 12/12/2026. Não é uma tentativa de reconstruir projetos antigos nem de transformar cada tópico em um motor independente.
+## Grafo mestre
 
-## 2. Inventário rastreável
+As setas mostram dependência ou fluxo de estado, não cronograma nem duplicação de motores.
 
-| Referência recuperada | Sistema | Estado |
-|---|---|---|
-| Mecânica 02 | Mundo físico, malha, câmera, mudança, objetos e computadores modulares | Aprovada |
-| Mecânica 28 | Interação física universal | Aprovada |
-| Mecânica 29 | Fabricação livre, objetos e máquinas próprias | Aprovada |
-| Mecânica 31 | Exploração astral, dimensões espirituais e evolução mediúnica avançada | Aprovada |
-| Mecânica 32 | Inteligências espirituais e entidades autônomas | Aprovada |
-| Mecânica 33 | Trabalhos espirituais, rituais, oferendas e combinações energéticas | Aprovada |
-| Mecânica 34 | Cartomancia, tarô, búzios e inteligência oracular | Aprovada |
-| Mecânica 35 | Incorporação, manifestações mediúnicas e desobsessão | Aprovada |
-| Mecânica 37 | Sistema jurídico, polícia, investigação criminal e justiça | Aprovada |
-| Mecânica 38 | Sistema bancário, investimentos, bolsa e patrimônio | Aprovada |
-| Mecânica 39 | Veículos físicos, transporte, viagens, manutenção e logística | Aprovada |
-| Mecânica 57 | Cultura, entretenimento, mídia, eventos e empresas culturais | Aprovada |
-| Mecânica 27 | Motor narrativo, histórias, missões, causalidade e consequências | Aprovada |
-| Sem numeração recuperada | Aprendizagem de conhecimentos reais e referências contemporâneas, preferencialmente brasileiras, em todas as áreas | Confirmada pelo usuário |
-| Sem numeração recuperada | NPCs contratáveis e propriedade de negócios além da empresa principal | Confirmada pelo usuário |
-| Sem numeração recuperada | Sistema de conquistas com publicação na Steam | Confirmada pelo usuário |
-| Sem numeração recuperada | Quatro personagens, início da história, casa alugada e mudança jogável | Confirmada pelo usuário |
-| Sem numeração recuperada | Mundo aberto contínuo, cidades conectadas e viagens demoradas | Confirmada pelo usuário |
-| Sem numeração recuperada | Tempo de jogo, modos de continuidade e sono conjunto | Confirmada pelo usuário |
-| Sem numeração recuperada | Ervas e plantas místicas usadas em trabalhos espirituais | Confirmada pelo usuário |
-| Sem numeração recuperada | Marcas fictícias inspiradas em empresas de tecnologia reais | Confirmada no brainstorm |
+```mermaid
+flowchart TB
+    U["Universo persistente: relógio e clima"]
+    S["Servidor cooperativo e persistência"]
+    M["Malha, geografia e objetos físicos"]
+    I["Interação: mãos, bolsos, recipientes e ferramentas"]
+    O["Abertura e mudança"]
+    V["Viagens, veículos e logística"]
+    C["Construção e infraestrutura"]
+    A["Saúde e necessidades"]
+    E["Economia e patrimônio"]
+    B["Empresas, trabalho e sociedade"]
+    P["Produção e comércio"]
+    G["Governo, lei e justiça"]
+    K["Educação e conhecimento"]
+    T["Computação, fabricação e IA"]
+    F["Ciência e evolução tecnológica"]
+    X["Investigação, espiritualidade e narrativa"]
+    Y["Cultura e mídia"]
+    Z["Conquistas"]
+    S --> U
+    S --> M
+    M --> I
+    M --> V
+    I --> O
+    I --> C
+    I --> T
+    I --> A
+    U --> A
+    U --> B
+    U --> Y
+    E --> P
+    E --> B
+    V --> P
+    G --> E
+    G --> B
+    K --> B
+    K --> F
+    F --> T
+    C --> T
+    T --> X
+    V --> X
+    A --> X
+    B --> X
+    G --> Y
+    X --> Y
+    O --> Z
+    X --> Z
+    B --> Z
+```
 
-A numeração acima é mantida somente nos itens cuja referência foi recuperada. Não atribuir números artificiais aos demais tópicos.
+## Fluxos que revelam as integrações
 
-## 3. Grafo de dependências
+```mermaid
+flowchart LR
+    W["Carteira e documento"] --> BK["Agência bancária"]
+    BK --> BO["Pagamento de pedido"]
+    BO -->|Boleto: 2 dias úteis| AP["Pedido aprovado"]
+    AP -->|Full: dia seguinte| R["Rota e campainha"]
+    R -->|Atendido| OB["Objeto entregue no mundo"]
+    R -->|Não atendido| D["Volta à base"]
+    D -->|Menos de 3 tentativas| R
+    D -->|Terceira falha| RF["Devolução e estorno"]
+    OB --> PC["Peça instalada no PC ou usada na bancada"]
+    PC --> EX["Experimento ou investigação"]
+```
 
-~~~mermaid
-flowchart TD
-    WORLD["Mundo 2D aberto, contínuo e persistente"]
-    OBJECTS["Blocos 1×1 de 10 cm, objetos e propriedades individuais"]
-    INTERACTION["Interação física universal — 28"]
-    FABRICATION["Fabricação livre — 29"]
-    COMPUTING["Computadores e tecnologia inicial"]
-    LEARNING["Aprendizagem e referências reais"]
-    NPC["NPCs e contratação"]
-    BUSINESS["Negócios próprios"]
-    FINANCE["Bancos, investimentos e patrimônio — 38"]
-    JUSTICE["Polícia, investigação e justiça — 37"]
-    SPIRIT["Sistema espiritual"]
-    MEDIUM["Habilidades mediúnicas e exploração astral — 31"]
-    ENTITIES["Entidades autônomas — 32"]
-    WORKS["Trabalhos, rituais, ervas e combinações — 33"]
-    ORACLES["Oráculos — 34"]
-    INCORP["Incorporação e desobsessão — 35"]
-    ACHIEVEMENTS["Conquistas e Steam"]
-    NARRATIVE["Narrativa e progressão — 27"]
-    MOBILITY["Veículos, viagens e logística — 39"]
-    CULTURE["Cultura, entretenimento e mídia — 57"]
-    TIME["Tempo, modos de mundo e sono"]
-    CHARACTERS["Personagens e início da campanha"]
+## Dono de cada estado e consumidor
 
-    WORLD --> OBJECTS
-    CHARACTERS --> NARRATIVE
-    TIME --> WORLD
-    OBJECTS --> INTERACTION
-    INTERACTION --> FABRICATION
-    FABRICATION --> COMPUTING
-    LEARNING --> COMPUTING
-    LEARNING --> MEDIUM
-    NPC --> BUSINESS
-    BUSINESS --> FINANCE
-    BUSINESS --> JUSTICE
-    INTERACTION --> WORKS
-    OBJECTS --> WORKS
-    MEDIUM --> ENTITIES
-    MEDIUM --> ORACLES
-    ENTITIES --> INCORP
-    WORKS --> INCORP
-    JUSTICE --> ACHIEVEMENTS
-    FINANCE --> ACHIEVEMENTS
-    COMPUTING --> ACHIEVEMENTS
-    MEDIUM --> ACHIEVEMENTS
-    BUSINESS --> ACHIEVEMENTS
-    MOBILITY --> ACHIEVEMENTS
-    CULTURE --> ACHIEVEMENTS
-    NARRATIVE --> ACHIEVEMENTS
-    WORLD --> MOBILITY
-~~~ 
-
-## 4. Regras de arquitetura
-
-1. **Um mundo, estados compartilhados:** um objeto fabricado, comprado, transportado ou usado em um trabalho espiritual é o mesmo objeto persistente.
-2. **Interação comum:** atividades físicas devem reutilizar o sistema de interação universal, sem criar controles incompatíveis por mecânica.
-3. **Conhecimento transversal:** aprender programação, finanças, direito ou espiritualidade utiliza a mesma lógica geral de estudo e aplicação, mas conteúdos e práticas específicos de cada área permanecem próprios.
-4. **NPCs são agentes do mundo:** contratar alguém para uma empresa não pode ser um menu isolado; a contratação precisa repercutir na rotina, no trabalho e na economia simulada.
-5. **Conquistas observam eventos reais:** o sistema de conquistas consome eventos de gameplay confirmados; não deve conceder progresso por telas abertas ou ações fictícias.
-
-## 5. Consolidação e não duplicação
-
-- Saúde, medicina e hospitais já haviam sido discutidos. Não criar outro sistema de saúde nem reintroduzir a mesma mecânica sob outro nome.
-- A referência à Mecânica 59 foi rejeitada por repetição. Não criar Mecânica 59.
-- Não converter cada área de conhecimento em uma árvore de habilidades independente sem necessidade.
-- Não criar um segundo sistema de interação física dentro de fabricação, trabalhos espirituais ou negócios.
+| Estado | Dono | Consumidores e regra de integração |
+| --- | --- | --- |
+| Horário, clima e execução de eventos | [Tempo](10_PERSONAGENS_ABERTURA_E_TEMPO.md) e [sessão](19_PLATAFORMA_E_SIMULACAO.md) | A presença governa o relógio; clima, fábrica, jornal, doença e conta leem esse mesmo relógio. |
+| Posse, localização, recipientes e ação física | [Mundo físico](01_MUNDO_FISICO_E_INTERACAO.md) | Caminhão, carteira, mochila, mudança e encomenda não duplicam o objeto. |
+| Condição interna, sintomas e prontuário | [Saúde](13_SAUDE_E_CUIDADO.md) | Diagnóstico é fluxo médico; eventos de segurança e epidemias não criam outro paciente. |
+| Propriedade, crédito, pagamentos e estornos | [Economia](06_FINANCAS_PATRIMONIO_E_JUSTICA.md) | Comércio, banco, empresa, obras e governo registram movimentações no mesmo modelo. |
+| Pedido, lote e tentativa de entrega | [Produção e comércio](16_PRODUCAO_E_COMERCIO.md) | [Mobilidade](11_MOBILIDADE_MUNDO_E_CULTURA.md) executa rota; financeiro executa liquidação. |
+| Estado planejado e estado construído | [Construção](15_CONSTRUCAO_E_INFRAESTRUTURA.md) | Editor não altera colisão imediatamente; instalações alimentam equipamentos. |
+| Vínculo, tarefa, cargo, rotina e memória | [Sociedade](05_NPCS_E_NEGOCIOS.md) | Educação, comércio e governo integram-se aos mesmos NPCs, não criam agendas paralelas. |
+| Lei, prova, processo e decisão pública | [Estado e justiça](14_ESTADO_E_JUSTICA.md) | Imprensa pode interpretar evento; sua versão não é estado canônico. |
+| Livro, formação, competência e prática | [Conhecimento](03_APRENDIZADO_E_REFERENCIAS.md) | Tecnologia e ciência consultam aprendizado; graduação não dá experiência automática. |
+| Programa, desenho, peça e equipamento | [Tecnologia](02_TECNOLOGIA_E_FABRICACAO.md) | ValderOS simula execução/rede; pesquisa e casos leem medidas de equipamento físico. |
+| Descoberta e catálogo por período | [Ciência](17_CIENCIA_E_EVOLUCAO.md) | Indústria e mercado consomem tecnologias disponíveis no período. |
+| Verdade do caso, evidência e interpretação | [Investigação](04_ESPIRITUALIDADE_E_MEDIUNIDADE.md) e [narrativa](12_NARRATIVA_E_PROGRESSAO.md) | Entidade ou fenômeno não é deduzido por um único sinal. |
+| Cobertura, obras culturais e programação | [Cultura](18_CULTURA_E_VIDA_PESSOAL.md) | Evento real da simulação pode virar notícia, vídeo, rádio ou jornal físico. |
+| Progresso e desbloqueio de conquista | [Conquistas](07_CONQUISTAS_E_STEAM.md) | Domínios emitem eventos; integração Steam não decide condição de gameplay. |
